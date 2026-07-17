@@ -1,0 +1,16 @@
+# Secrets — critical, never commit
+.env
+
+# Local data
+pages.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Notebooks
+*.ipynb
+
+# OS
+.DS_Store
