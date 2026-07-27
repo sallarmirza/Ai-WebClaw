@@ -1,12 +1,8 @@
 # 🌐 Vector-less AI WebCrawler
 
 An AI-powered website crawler and conversational assistant that allows users to chat with an entire website **without using embeddings or a vector database**.
-
 Instead of generating embeddings for every page, the application crawls a website, extracts and cleans its content, caches it in Redis, and leverages Google's Gemini large-context models to answer questions directly from the cached data.
-
 This architecture eliminates the overhead of embedding generation and vector indexing while providing grounded answers for small-to-medium sized websites.
-
----
 
 ## ✨ Features
 
@@ -53,7 +49,6 @@ This architecture eliminates the overhead of embedding generation and vector ind
   - Cleans and formats JSON responses
   - Uses them directly as context
 
----
 
 # 🏗️ Architecture
 
@@ -130,7 +125,6 @@ Answer
 
 No additional crawling occurs unless the user explicitly clears the cache.
 
----
 
 # 🚀 Why Vector-less?
 
